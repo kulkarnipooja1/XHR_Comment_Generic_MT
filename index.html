@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> XHR Comments Generic (MT)</title>
+
+    <link
+        rel="stylesheet"
+        href =  "https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous" />
+     
+     <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+          crossorigin="anonymous"
+          referrerpolicy="no-referrer"> 
+    <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+ <body> 
+ 
+<div class="container my-5">
+
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="card formCard mb-5">
+                <div class="card-header bg-success text-white">
+                    <h3 class="mb-0 text-center"> XHR Comments CRUD </h3>
+                </div>
+
+                <div class="card-body">
+
+                    <form id="commentForm">
+
+                        <div class="form-group">
+                            <label>Name*</label>
+                            <input required
+                                type="text"
+                                id="name"
+                                class="form-control"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Email*</label>
+                            <input required
+                                type="email"
+                                id="email"
+                                class="form-control"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Comment*</label>
+                            <textarea required
+                                id="body"
+                                rows="4"
+                                class="form-control"
+                                required></textarea>
+                        </div>
+
+                        <button
+                            type="submit"
+                            id="addBtn"
+                            class="btn btn-primary btn-block">
+                            Add Comment
+                        </button>
+
+                        <button
+                            type="submit"
+                            id="updateBtn"
+                            class="btn btn-warning btn-block d-none">
+                            Update Comment
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="row" id="commentContainer"></div>
+
+	<div class="col-md-6 mb-4" >
+    <!--        <div class="card comment-card h-100">
+                <div class="card-header">
+                    <h5 class="commentName mb-0">
+                        name
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <p>
+                        <strong>Email :</strong>
+                        <span class="commentEmail">  email </span>
+                    </p>       
+                    <p class="commentBody"> Body </p>                   
+                </div>
+                <div class="card-footer  d-flex justify-content-between">
+
+					 <i class="fa-solid fa-pen-to-square fa-2x text-primary" role = "button"> </i>
+					  <i class="fa-solid fa-trash fa-2x text-danger" role = "button"> </i>
+
+                </div>
+            </div>  -->
+        </div>
+    </div>
+
+     <div class="spinner d-none" id="spinner">
+        <div class="spinner-border text-primary" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>  		  
+
+      <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>     
+      <script src="./assets/js/app.js"></script> 
+    </body>
+</html>
